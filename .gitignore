@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# single-file build intermediate output (final file is written to offline/)
+dist-single

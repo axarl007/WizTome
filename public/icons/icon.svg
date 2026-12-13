@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#141414"/>
+  <rect width="512" height="256" fill="#f3d417"/>
+  <rect x="226" y="300" width="60" height="150" rx="6" fill="#d7262e"/>
+  <text x="256" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="150" font-style="italic" fill="#1c1a17">PM</text>
+</svg>

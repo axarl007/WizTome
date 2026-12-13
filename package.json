@@ -7,9 +7,12 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:offline": "node scripts/build-single.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
     "@tailwindcss/vite": "^4.3.1",
     "embla-carousel-react": "^8.6.0",
     "react": "^19.2.7",
